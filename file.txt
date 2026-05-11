@@ -1,0 +1,40 @@
+contact app
+
+Requirements: 
+    Create a contact
+    Get a list of all contacts
+    Get a single contact
+    Modifying the contact
+    Delete a contact
+
+API endpoints:
+     /contacts
+         GET
+         POST
+        request -> {
+            firstName
+            lastName
+            email
+            mobile
+            notes
+            isFavorite
+         }
+     /contacts/{contactId}
+         GET
+         PUT
+         DELETE
+
+     Contacts:
+      firstName
+      lastName
+      email
+      mobile
+      notes
+      isFavorite
+
+version control
+
+/api/v1/
+/api/v2/
+
+query params -> /api/contacts?apiVersion=1
